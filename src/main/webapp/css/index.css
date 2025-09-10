@@ -1,0 +1,20 @@
+@charset "UTF-8";
+body {
+    background-color: #fdfdfd;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    padding: 100px;
+}
+
+a {
+    padding: 10px 20px;
+    margin: 10px;
+    background-color: #007bff;
+    color: white;
+    border-radius: 5px;
+    text-decoration: none;
+}
+
+a:hover {
+    background-color: #0056b3;
+}
